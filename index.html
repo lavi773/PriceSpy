@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PriceSpy - Compare Prices</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Search -->
+    <header>
+        <div class="logo">
+            <i class="fas fa-search-dollar"></i> PriceSpy
+        </div>
+        <form id="search-form">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search product (e.g., Headphones)...">
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </div>
+        </form>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div id="loading" class="hidden">
+            <i class="fas fa-spinner fa-spin"></i> Searching best prices...
+        </div>
+        
+        <div id="results-header">
+            <h2>Latest Deals</h2>
+            <p id="result-count">Showing all products</p>
+        </div>
+
+        <div id="product-grid" class="grid-container">
+            <!-- Products will be injected here by JS -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 PriceSpy Comparison. All rights reserved. Lavanya Sharma</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
